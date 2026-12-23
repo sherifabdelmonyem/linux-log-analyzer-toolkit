@@ -16,3 +16,5 @@ During routine server troubleshooting and incident triage, engineers often need 
 chmod +x scripts/analyze_logs.sh
 ./scripts/analyze_logs.sh sample.log
 ```
+## Sample Output
+![Terminal output on debiansrv1](docs/terminal-output.png)
