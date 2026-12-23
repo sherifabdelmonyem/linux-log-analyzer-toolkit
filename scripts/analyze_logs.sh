@@ -1,5 +1,5 @@
 LOG_FILE="${1:-sample.log}"
-REPORT_DATE=$(date +Y%-%m-%d)
+REPORT_DATE=$(date +%Y-%m-%d)
 REPORT_FILE="report_${REPORT_DATE}.txt"
 echo "=== Log Analysis Report ($REPORT_DATE) ===" | tee "$REPORT_FILE"
 echo "---------------------------------" | tee -a "$REPORT_FILE"
