@@ -1,0 +1,7 @@
+2026-12-22 10:00:01 INFO Server started successfully
+2026-12-22 10:05:12 ERROR Database connection failed
+2026-12-22 10:06:00 INFO User login ok
+2026-12-22 10:10:44 CRITICAL Disk usage at 98%
+2026-12-22 10:12:03 HTTP 404 Not Found /admin
+2026-12-22 10:15:20 HTTP 500 Internal Server Error
+2026-12-22 10:18:00 ERROR Timeout waiting for response
